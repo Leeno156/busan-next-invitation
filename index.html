@@ -120,7 +120,7 @@ footer .nm{font:500 10px/1 "Cormorant Garamond",serif;letter-spacing:.22em;margi
 
 부산넥스트한방병원은 그 회복의 시간을
 함께 걷는 병원이 되고자
-한방재활의학과 · 침구의학과 · 한방내과
+침구의학과 · 한방재활의학과 · 한방내과
 전문의 협진 체계와 365일 입원 집중치료 환경을
 갖추고 새롭게 문을 엽니다.
 
@@ -191,7 +191,7 @@ footer .nm{font:500 10px/1 "Cormorant Garamond",serif;letter-spacing:.22em;margi
 </main>
 <script>
 {
-  const parts=[['PART 1','개원식',[['개회 선언'],['국민의례'],['내빈 소개'],['병원 연혁 및 경과보고'],['기념사 · 인사말','넥스트 메디컬 네트워크 대표 진택근 · 병원장 박재흥'],['축사','국회의원 ○○○'],['케이크 커팅식'],['단체 기념 촬영'],['폐회 선언 및 2부 안내']]],
+  const parts=[['PART 1','개원식',[['개회 선언'],['내빈 소개'],['병원 연혁 및 경과보고'],['기념사 · 인사말','넥스트 메디컬 네트워크 대표 진택근 · 병원장 박재흥'],['축사','국회의원 ○○○'],['케이크 및 리본 커팅식'],['단체 기념 촬영'],['폐회 선언 및 2부 안내']]],
     ['PART 2','송년의 밤',[['건배 제의'],['만찬 및 병원 내부 라운딩'],['송년 이벤트'],['마무리 인사 및 기념품 증정']]]];
   document.getElementById('prog').innerHTML=parts.map(([en,ko,rows])=>`<li class="part"><b>${en}</b>${ko}</li>`+rows.map(([t,s],i)=>`<li><span>${String(i+1).padStart(2,'0')}</span><div>${t}${s?`<small>${s}</small>`:''}</div></li>`).join('')).join('');
 
