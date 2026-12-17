@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>부산넥스트한방병원 개원식 초대장</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=Noto+Sans+KR:wght@300;350;400;500&family=Noto+Serif+KR:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#2f2b28;--sub:#6e655d;--gold:#9a8571;--paper:#f5f2ed;--sand:#ede7df;--card:#fbf9f6;--line:#e4dcd2}
+*{box-sizing:border-box;min-width:0}
+html{background:#e6dfd6}
+body{margin:0;color:var(--ink);font:400 15px/1.75 "Noto Sans KR",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+main{max-width:430px;margin:0 auto;background:var(--paper);box-shadow:0 0 40px rgba(47,43,40,.08)}
+img{display:block;width:100%;height:auto}
+a{color:inherit}
+section{padding:64px 28px}
+.sand{background:var(--sand)}
+.en{font-family:"Cormorant Garamond",serif}
+.serif{font-family:"Noto Serif KR",serif}
+.eyebrow{font:italic 400 16px/1 "Cormorant Garamond",serif;letter-spacing:.18em;color:var(--gold);text-align:center;margin:0 0 12px}
+h2{font:500 22px/1.3 "Noto Serif KR",serif;text-align:center;margin:0}
+h2::after{content:"";display:block;width:24px;height:1px;background:var(--gold);margin:12px auto 0}
+.head{margin-bottom:28px}
+
+/* cover */
+.cover{position:relative;height:100svh;min-height:620px;max-height:860px;background:#4a443e;color:#fff;text-align:center;display:flex;flex-direction:column;justify-content:flex-end;padding:0 24px 64px}
+.cover::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,27,25,.15) 0,rgba(30,27,25,0) 40%,rgba(30,27,25,.4) 100%)}
+.cover>*{position:relative}
+.cover .top{position:absolute;top:36px;left:0;right:0;font:500 11px/1 "Cormorant Garamond",serif;letter-spacing:.22em}
+.cover .go{font:italic 400 30px/1.2 "Cormorant Garamond",serif;margin:0 0 14px}
+.cover h1{font:500 30px/1.45 "Noto Serif KR",serif;margin:0}
+.cover hr{width:32px;border:0;border-top:1px solid rgba(255,255,255,.7);margin:16px auto}
+.cover .date{font:300 15px/1.5 "Noto Sans KR",sans-serif;margin:0 0 12px;letter-spacing:.02em}
+.cover .place{font:300 13px/1.5 "Noto Sans KR",sans-serif;margin:0;opacity:.95}
+
+/* greeting */
+.photo{border-radius:2px;overflow:hidden;background:var(--line)}
+.letter{font-weight:350;text-align:center;margin:28px 0 28px;white-space:pre-line}
+.sign{display:flex;justify-content:center;align-items:baseline;gap:8px;color:var(--sub);font-size:14px}
+.sign b{font:600 18px/1 "Noto Serif KR",serif;color:var(--ink)}
+
+/* info rows */
+.card{background:var(--card);border-radius:4px;padding:6px 20px}
+.row{display:grid;grid-template-columns:64px minmax(0,1fr);gap:0 12px;padding:18px 0;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row dt{font:500 13px/1.75 "Noto Sans KR",sans-serif;color:var(--gold)}
+.row dd{margin:0;white-space:pre-line}
+.note{font:300 12px/1.6 "Noto Sans KR",sans-serif;color:var(--sub);text-align:center;margin:28px 0 0}
+.row a{text-decoration:none;border-bottom:1px solid var(--line)}
+
+/* program */
+ol.prog{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+ol.prog li{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center;min-height:58px;border-top:1px solid var(--line)}
+ol.prog li:first-child{border-top:0}
+ol.prog span{font:500 22px/1 "Cormorant Garamond",serif;color:var(--gold);padding-left:6px}
+
+/* gallery */
+.lead{font-weight:350;font-size:14px;color:var(--sub);text-align:center;margin:-4px 0 28px;white-space:pre-line}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 8px}
+.grid figure{margin:0}
+.grid figure.wide{grid-column:1/-1}
+.grid figcaption{font-size:12px;line-height:1.4;color:var(--sub);margin-top:8px}
+.grid .photo{aspect-ratio:163/118}
+.grid .wide .photo{aspect-ratio:334/210}
+.grid img{height:100%;object-fit:cover}
+
+/* care */
+.care{display:grid;gap:28px}
+.care article{background:var(--card);border-radius:4px;padding:20px 22px 22px}
+.care i{font:italic 400 16px/1.2 "Cormorant Garamond",serif;color:var(--gold)}
+.care h3{font:500 17px/1.4 "Noto Serif KR",serif;margin:6px 0 6px}
+.care p{font-weight:350;font-size:13px;line-height:1.6;color:var(--sub);margin:0;white-space:pre-line}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:28px;padding:0 4px}
+.chips span{border:1px solid var(--gold);border-radius:999px;color:var(--gold);font-size:12px;line-height:1;padding:7px 13px}
+
+/* location */
+.addr{text-align:center;margin:28px 0}
+.addr h3{font:600 18px/1.4 "Noto Serif KR",serif;margin:0 0 4px}
+.addr p{font-size:13px;color:var(--sub);margin:0}
+.addr .tel{font:500 15px/1.4 "Cormorant Garamond",serif;color:var(--gold);text-decoration:none;letter-spacing:.04em;display:inline-block;margin-top:4px}
+.map{display:block;border-radius:4px;overflow:hidden}
+.btns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:28px 0}
+.btns a{display:flex;align-items:center;justify-content:center;min-height:44px;background:#fff;border:1px solid #ddd5cb;border-radius:2px;font:500 13px/1 "Noto Sans KR",sans-serif;text-decoration:none}
+.btns a:active{background:var(--card)}
+.btns a:focus-visible,.row a:focus-visible,.tel:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.trans .row{grid-template-columns:52px minmax(0,1fr);padding:14px 0}
+.trans .row:first-child{border-top:0}
+
+footer{background:#26231f;color:#fff;text-align:center;padding:40px 24px 44px}
+footer p{margin:0}
+footer .ty{font:italic 400 24px/1.2 "Cormorant Garamond",serif}
+footer .nm{font:500 10px/1 "Cormorant Garamond",serif;letter-spacing:.22em;margin-top:12px;opacity:.85}
+</style>
+</head>
+<body>
+<main>
+
+<header class="cover">
+  <p class="top">BUSAN NEXT KOREAN MEDICINE HOSPITAL</p>
+  <p class="go">Grand Opening</p>
+  <h1>부산넥스트한방병원<br>개원식에 초대합니다</h1>
+  <hr>
+  <p class="date">2026. 12. 29 (화) &nbsp;오후 6시 30분</p>
+  <p class="place">부산넥스트한방병원 14층 강당</p>
+</header>
+
+<section>
+  <div class="head"><p class="eyebrow">INVITATION</p><h2>모시는 글</h2></div>
+  <div class="photo"><img src="img/greeting.jpg" alt="진료센터와 도수재활센터 입구가 보이는 병원 로비" width="1002" height="600"></div>
+  <p class="letter">수술 이후의 회복은 병원 문을 나서는 순간부터
+다시 시작됩니다.
+
+부산넥스트한방병원은 그 회복의 시간을
+함께 걷는 병원이 되고자
+한방재활의학과 · 침구의학과 · 한방내과
+전문의 협진 체계와 365일 입원 집중치료 환경을
+갖추고 새롭게 문을 엽니다.
+
+새로운 출발의 자리에 귀한 걸음 하시어
+격려와 축하로 함께해 주시면
+더없는 기쁨이겠습니다.</p>
+  <p class="sign">부산넥스트한방병원 병원장 <b>박재흥</b> 올림</p>
+</section>
+
+<section class="sand">
+  <div class="head"><p class="eyebrow">DATE &amp; PLACE</p><h2>일시 및 장소</h2></div>
+  <dl class="card">
+    <div class="row"><dt>일시</dt><dd>2026년 12월 29일 화요일
+오후 6시 30분</dd></div>
+    <div class="row"><dt>장소</dt><dd>부산넥스트한방병원
+14층 강당</dd></div>
+    <div class="row"><dt>주소</dt><dd>부산광역시 수영구 수영로 371
+(남천동)</dd></div>
+    <div class="row"><dt>문의</dt><dd><a href="tel:051-623-1000">051-623-1000</a></dd></div>
+  </dl>
+  <p class="note">※ 참석해 주신 분들께 소정의 기념품을 드립니다.</p>
+</section>
+
+<section>
+  <div class="head"><p class="eyebrow">PROGRAM</p><h2>개원식 순서</h2></div>
+  <ol class="prog" id="prog"></ol>
+</section>
+
+<section>
+  <div class="head"><p class="eyebrow">SPACE</p><h2>새롭게 준비한 공간</h2></div>
+  <p class="lead">회복에만 집중할 수 있도록
+편안하고 정돈된 공간을 준비했습니다.</p>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="sand">
+  <div class="head"><p class="eyebrow">OUR CARE</p><h2>진료 안내</h2></div>
+  <div class="care" id="care"></div>
+  <div class="chips" id="chips"></div>
+</section>
+
+<section>
+  <div class="head"><p class="eyebrow">LOCATION</p><h2>오시는 길</h2></div>
+  <div class="photo"><img src="img/building.jpg" alt="부산넥스트한방병원이 있는 수영로 371 건물 외관" width="1002" height="801" loading="lazy"></div>
+  <div class="addr">
+    <h3>부산넥스트한방병원</h3>
+    <p>부산광역시 수영구 수영로 371 (남천동) 14층 강당</p>
+    <a class="tel" href="tel:051-623-1000">Tel. 051-623-1000</a>
+  </div>
+  <a class="map" href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%EB%84%A5%EC%8A%A4%ED%8A%B8%ED%95%9C%EB%B0%A9%EB%B3%91%EC%9B%90" aria-label="네이버 지도에서 부산넥스트한방병원 보기"><img src="map.svg" alt="남천역 3번 출구에서 도보 약 1분 거리의 병원 위치 약도" width="334" height="250" loading="lazy"></a>
+  <nav class="btns" aria-label="지도 앱으로 보기">
+    <a href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%EB%84%A5%EC%8A%A4%ED%8A%B8%ED%95%9C%EB%B0%A9%EB%B3%91%EC%9B%90">네이버 지도</a>
+    <a href="https://map.kakao.com/link/search/%EB%B6%80%EC%82%B0%EB%84%A5%EC%8A%A4%ED%8A%B8%ED%95%9C%EB%B0%A9%EB%B3%91%EC%9B%90">카카오맵</a>
+    <a href="tmap://search?name=%EB%B6%80%EC%82%B0%EB%84%A5%EC%8A%A4%ED%8A%B8%ED%95%9C%EB%B0%A9%EB%B3%91%EC%9B%90">티맵</a>
+  </nav>
+  <dl class="trans">
+    <div class="row"><dt>지하철</dt><dd>부산 2호선 남천역 하차, 도보 약 1분</dd></div>
+    <div class="row"><dt>주차</dt><dd>건물 내 타워주차장 이용 가능
+(오후 10시까지)</dd></div>
+  </dl>
+</section>
+
+<footer>
+  <p class="ty">Thank you</p>
+  <p class="nm">BUSAN NEXT KOREAN MEDICINE HOSPITAL</p>
+</footer>
+
+</main>
+<script>
+{
+  const prog=['개회 및 내빈 소개','국민의례','병원장 인사말','내빈 축사','개원 테이프 커팅','기념 촬영','병원 시설 투어 및 다과'];
+  document.getElementById('prog').innerHTML=prog.map((t,i)=>`<li><span>${String(i+1).padStart(2,'0')}</span>${t}</li>`).join('');
+
+  const gal=[['lobby','12F 외래층 · 접수 및 대기실','wide'],['clinic','진료실'],['acu','침구실'],['rehab','도수재활센터'],['ward','입원층 라운지'],['room1','1인 입원실'],['room4','4인 입원실']];
+  document.getElementById('grid').innerHTML=gal.map(([f,c,w])=>`<figure class="${w||''}"><div class="photo"><img src="img/${f}.jpg" alt="${c}" loading="lazy"></div><figcaption>${c}</figcaption></figure>`).join('');
+
+  const care=[['수술 후 재활 집중치료','수술 이후 회복 단계에 맞춘\n한방 재활 프로그램을 운영합니다.'],['365일 입원 집중치료','주말·공휴일에도 의료진이 상주하며\n1인실 입원 환경을 갖추었습니다.'],['전문의 · 한양방 협진','한방재활의학과 · 침구의학과 · 한방내과\n전문의 협진에 양방 협진을 더해\n필요한 검사와 치료를 함께 살핍니다.']];
+  document.getElementById('care').innerHTML=care.map(([h,p],i)=>`<article><i>0${i+1}</i><h3>${h}</h3><p>${p}</p></article>`).join('');
+
+  const chips=['추나요법','도수치료','운동치료','체외충격파','신장분사','재활 CPM','Ex-body','X-ray · 초음파'];
+  document.getElementById('chips').innerHTML=chips.map(c=>`<span>${c}</span>`).join('');
+}
+</script>
+</body>
+</html>
