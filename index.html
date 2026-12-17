@@ -55,6 +55,12 @@ ol.prog{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink);borde
 ol.prog li{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center;min-height:58px;border-top:1px solid var(--line)}
 ol.prog li:first-child{border-top:0}
 ol.prog span{font:500 22px/1 "Cormorant Garamond",serif;color:var(--gold);padding-left:6px}
+ol.prog li.part{display:flex;gap:8px;align-items:center;min-height:0;padding:24px 0 8px;border-top:0;font-weight:700;font-size:16px}
+ol.prog li.part:first-child{padding-top:10px}
+ol.prog li.part b{font:600 13px/1 "EB Garamond","Cormorant Garamond",serif;letter-spacing:.1em;color:var(--gold)}
+ol.prog li.part+li{border-top:0}
+ol.prog small{display:block;font-size:12px;color:#7a7873;margin-top:2px;word-break:keep-all}
+ol.prog li>div{padding:10px 0}
 
 /* gallery */
 .lead{font-weight:350;font-size:14px;color:var(--sub);text-align:center;margin:-4px 0 28px;white-space:pre-line}
@@ -185,8 +191,9 @@ footer .nm{font:500 10px/1 "Cormorant Garamond",serif;letter-spacing:.22em;margi
 </main>
 <script>
 {
-  const prog=['개회 및 내빈 소개','국민의례','병원장 인사말','내빈 축사','개원 테이프 커팅','기념 촬영','병원 시설 투어 및 다과'];
-  document.getElementById('prog').innerHTML=prog.map((t,i)=>`<li><span>${String(i+1).padStart(2,'0')}</span>${t}</li>`).join('');
+  const parts=[['PART 1','개원식',[['개회 선언'],['국민의례'],['내빈 소개'],['병원 연혁 및 경과보고'],['기념사 · 인사말','넥스트 메디컬 네트워크 대표 진택근 · 병원장 박재흥'],['축사','국회의원 ○○○'],['케이크 커팅식'],['단체 기념 촬영'],['폐회 선언 및 2부 안내']]],
+    ['PART 2','송년의 밤',[['건배 제의'],['만찬 및 병원 내부 라운딩'],['송년 이벤트'],['마무리 인사 및 기념품 증정']]]];
+  document.getElementById('prog').innerHTML=parts.map(([en,ko,rows])=>`<li class="part"><b>${en}</b>${ko}</li>`+rows.map(([t,s],i)=>`<li><span>${String(i+1).padStart(2,'0')}</span><div>${t}${s?`<small>${s}</small>`:''}</div></li>`).join('')).join('');
 
   const gal=[['lobby','12F 외래층 · 접수 및 대기실','wide'],['clinic','진료실'],['acu','침구실'],['rehab','도수재활센터'],['ward','입원층 라운지'],['room1','1인 입원실'],['room4','4인 입원실']];
   document.getElementById('grid').innerHTML=gal.map(([f,c,w])=>`<figure class="${w||''}"><div class="photo"><img src="img/${f}.jpg" alt="${c}" loading="lazy"></div><figcaption>${c}</figcaption></figure>`).join('');
